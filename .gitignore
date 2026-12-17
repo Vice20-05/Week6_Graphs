@@ -1,0 +1,10 @@
+build/
+out/
+output/
+.github/
+.vscode/settings.json
+.settings/
+__pycache__/
+graphs/test_*.txt
+
+
